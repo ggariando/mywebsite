@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website - JJK Edition</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: linear-gradient(rgba(255, 0, 0, 0.6), rgba(0, 0, 0, 0.9)),
+        url('https://wallpapercave.com/wp/wp9112827.jpg'); /* JJK background */
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      text-align: center;
+      color: white;
+      margin: 0;
+      padding: 50px;
+    }
+
+    h1 {
+      color: #ff2b2b;
+      text-shadow: 2px 2px 10px black;
+      margin-bottom: 40px;
+      font-size: 2.5em;
+    }
+
+    .menu-box {
+      background-color: rgba(0, 0, 0, 0.85);
+      border: 3px solid #ff2b2b;
+      border-radius: 15px;
+      width: 400px;
+      margin: 20px auto;
+      padding: 30px;
+      box-shadow: 0 0 25px #ff0000;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .menu-box:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px #ff0000;
+    }
+
+    button {
+      display: block;
+      width: 80%;
+      margin: 15px auto;
+      padding: 15px;
+      font-size: 18px;
+      font-weight: bold;
+      color: white;
+      background-color: #ff0000;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s, box-shadow 0.3s;
+    }
+
+    button:hover {
+      background-color: #ff000;
+      box-shadow: 0 0 10px #ff0000;
+    }
+
+    footer {
+      margin-top: 50px;
+      color: #fbc02d;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1> My Website uwu </h1>
+
+  <div class="menu-box">
+    <h2>Select a Program</h2>
+
+    <button onclick="window.location.href='Conversion.html'">Smart Unit Converter</button>
+    <button onclick="window.location.href='Incometaxcalculator.html'">Income Tax Calculator</button>
+    <button onclick="window.location.href='Factorial and natural numbers.html'">Factorialandnaturalnumbers.html</button>
+    <button onclick="window.location.href='simplepayroll.html'">Simple Payroll System</button>
+  </div>
+
+  <footer>
+    <p> hayyoooooooooooooooo </p>
+  </footer>
+
+</body>
+</html>
